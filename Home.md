@@ -1,5 +1,6 @@
 
 # Телеграм бот для приюта животных Казахстан.
+![](https://i.ibb.co/M5HW4ny/photo-2023-06-13-19-35-44.jpg)
 
 [https://t.me/Animal_Shelter_KZ_Bot](https://t.me/Animal_Shelter_KZ_Bot)
 
